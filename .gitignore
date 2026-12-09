@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+chest_xray/
+*.zip
+.DS_Store
+.ipynb_checkpoints/

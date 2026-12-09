@@ -1,0 +1,9 @@
+{
+  "threshold": 0.6375534534454346,
+  "test_auc": 0.9947936507936508,
+  "test_sensitivity": 0.9428571428571428,
+  "test_specificity": 0.9885714285714285,
+  "n_train": 2940,
+  "n_test": 630,
+  "dataset": "TB Chest Radiography Database (Kaggle: tawsifurrahman)"
+}

@@ -1,0 +1,8 @@
+streamlit
+torch
+torchvision
+torchxrayvision
+opencv-python-headless
+numpy
+pillow
+google-genai
